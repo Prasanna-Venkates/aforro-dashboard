@@ -63,7 +63,7 @@ https://jsonplaceholder.typicode.com/users
 ### Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Prasanna-Venkates/aforro-dashboard.git
 ```
 
 ### Install Dependencies
